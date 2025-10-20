@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @rene-gladis
 - 👀 I’m interested in ...
-- 🌱 I’m currently learning React
+- 🌱 I’m currently learning React and Kotlin
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- 📫 How to reach me ... Please don't
 
 <!---
 rene-gladis/rene-gladis is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
